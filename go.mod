@@ -11,7 +11,7 @@ require (
 	github.com/google/go-cmp v0.7.0
 	github.com/google/go-containerregistry v0.22.1
 	github.com/google/go-containerregistry/pkg/authn/k8schain v0.0.0-20250115185438-c4dd792fa06c
-	github.com/samyfodil/wazy v0.8.2
+	github.com/samyfodil/wazy v0.9.0
 	github.com/stoewer/go-strcase v1.4.0
 	k8s.io/api v0.37.3
 	k8s.io/apiextensions-apiserver v0.37.3
